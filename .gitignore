@@ -1,0 +1,10 @@
+venv
+*.csv
+models/
+feature_importance/
+catboost_info/
+Paper/
+*.json
+*.png
+*.pkl
+*.pptx
